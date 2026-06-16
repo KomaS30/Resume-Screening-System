@@ -1,0 +1,5 @@
+Candidate Ranking Report
+
+Komal : 70
+Rahul : 50
+Priya : 40
